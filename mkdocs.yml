@@ -1,8 +1,13 @@
 # code: language=yaml
 site_name: Ansible Hackathon Guide
 site_description: Use-Case Guide for Computacenter Ansible Hackathon
-copyright: Copyright &copy; Computacenter Ansible Community 2025
+site_url: "https://computacenter-com.github.io/ansible-hackathon/"
+copyright: Copyright &copy; Computacenter Ansible Community 2025-2026
 edit_uri: ""
+extra:
+  version:
+    provider: mike
+    default: latest
 extra_css:
   - assets/stylesheets/extra.css
   - assets/stylesheets/tables.css
@@ -61,17 +66,10 @@ plugins:
       locale: en
       exclude:
         - index.md
-  - privacy
-  - print-site:
-    # This plugin should always defined as the last one
-      add_cover_page: true
-      add_print_site_banner: true
-      cover_page_template: "docs/assets/pdf/cover-page.tpl"
-      enabled: !ENV [ENABLED_PRINT_SITE, True]
-      print_page_title: ""
-      print_site_banner_template: "docs/assets/pdf/print-banner.tpl"
+  - mike:
 theme:
   name: material
+  variant: classic
   custom_dir: docs/assets/overrides
   icon:
     repo: fontawesome/brands/github
@@ -105,8 +103,8 @@ theme:
       toggle:
         icon: material/brightness-7
         name: Switch to light mode
-repo_url: https://github.com/TimGrt/Ansible-Hackathon
-repo_name: TimGrt/Ansible-Hackathon
+repo_url: https://github.com/computacenter-com/ansible-hackathon
+repo_name: computacenter-com/ansible-hackathon
 # Navigation definition
 nav:
   - "Overview":

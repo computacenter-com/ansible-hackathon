@@ -6,7 +6,7 @@
     <a target="_blank" href="https://ansible.readthedocs.io/projects/sign/en/latest/index.html"><img style="vertical-align: middle" src="../../assets/images/ansible-logo-clear-white.png#only-dark" width="100" alt="Ansible Logo"></a>
     <a target="_blank" href="https://demo.netbox.dev/"><img style="vertical-align: middle" src="../../assets/images/netbox-logo.png" width="100" alt="Netbox Logo"></a>
     <a target="_blank" href="https://galaxy.ansible.com/ui/repo/published/infra/aap_configuration/"><img style="vertical-align: middle" src="../../assets/images/aap-logo.png" width="100" alt="AAP Logo"></a>
-    <a target="_blank" href="https://github.com/TimGrt/Ansible-Hackathon"><img style="vertical-align: middle" src="../../assets/images/git-logo.png" width="100" alt="Git Logo"></a>
+    <a target="_blank" href="https://github.com/computacenter-com/ansible-hackathon"><img style="vertical-align: middle" src="../../assets/images/git-logo.png" width="100" alt="Git Logo"></a>
 </p>
 
 ## Übersicht
@@ -37,7 +37,7 @@ Folgende Tools sollen hier bei zum Einsatz kommen:
     Das Team aus Use-Case 1 erstellt VM-Instanzen in OpenShift Virtualization, auf diesen VMs sollt ihr *automatisiert* eine Webserver konfigurieren, welcher die Dokumentation des Projekts anzeigt. Es kann das GitHub Projekt des Hackathon verwendet werden und um die Dokumentation erweitert werden.
 
     !!! success
-        Bis die VMs bereitstehen, sollt ihr euer Playbook lokal, mithilfe von Molecule entwickeln, nutzt dabei die Beschreibung aus dem [Best Practice Guide](https://timgrt.github.io/Ansible-Best-Practices/development/testing/){ target=_blank }.  
+        Bis die VMs bereitstehen, sollt ihr euer Playbook lokal, mithilfe von Molecule entwickeln, nutzt dabei die Beschreibung aus dem [Best Practice Guide](https://computacenter-com.github.io/Ansible-Best-Practices/development/testing/){ target=_blank }.  
         Ein passender Test-Container (UBI8 Init-Container, verhält sich sehr ähnlich zu RHEL8-VM) ist hier zu finden: [ghcr.io/timgrt/rhel8-molecule-test-image:main](https://github.com/TimGrt/rhel8-molecule-test-image/pkgs/container/rhel8-molecule-test-image){ target=_blank }
 
     ??? abstract "Tipps zum Deployment der Dokumentation"
@@ -46,7 +46,7 @@ Folgende Tools sollen hier bei zum Einsatz kommen:
 
         :one: Webserver-Paket `httpd` installieren  
         :two: Git-Paket `git` installieren  
-        :three: Projekt per HTTPS klonen: `https://github.com/TimGrt/Ansible-Hackathon.git`  
+        :three: Projekt per HTTPS klonen: `https://github.com/computacenter-com/ansible-hackathon.git`  
         :four: Notwendige Python-Version `python3.12` und Python-Paket-Manager `python3.12-pip` installieren  
         :five: Python-Dependencies `requirements.txt`des Projekts installieren (passenden Paketmanager auswählen!)  
         :six: MkDocs Projekt bauen: `python3.12 -m mkdocs build --site-dir /var/www/html`  

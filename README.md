@@ -2,7 +2,7 @@
 
 This repository contains the use-case descriptions and documentation for the Computacenter Ansible Hackathon.  
 
-[![Linting](https://github.com/TimGrt/Ansible-Hackathon/actions/workflows/ci.yml/badge.svg)](https://github.com/TimGrt/Ansible-Hackathon/actions/workflows/ci.yml) [![Deployment](https://github.com/TimGrt/Ansible-Hackathon/actions/workflows/cd.yml/badge.svg)](https://github.com/TimGrt/Ansible-Hackathon/actions/workflows/cd.yml) [![Built with Material for MkDocs](https://img.shields.io/badge/Material_for_MkDocs-526CFE?logo=MaterialForMkDocs&logoColor=white)](https://squidfunk.github.io/mkdocs-material/)
+[![Linting](https://github.com/computacenter-com/ansible-hackathon/actions/workflows/ci.yml/badge.svg)](https://github.com/computacenter-com/ansible-hackathon/actions/workflows/ci.yml) [![Zensical Badge](https://img.shields.io/badge/Made_with_Zensical-grey?logo=zensical)](https://zensical.org/about/) [![prek](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/j178/prek/master/docs/assets/badge-v0.json)](https://github.com/j178/prek)
 
 ## Development
 

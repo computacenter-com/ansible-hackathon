@@ -5,7 +5,7 @@
     <a target="_blank" href="https://demo.netbox.dev/"><img style="vertical-align: middle" src="../../assets/images/netbox-logo.png" width="100" alt="Netbox Logo"></a>
     <a target="_blank" href="https://galaxy.ansible.com/ui/repo/published/infra/aap_configuration/"><img style="vertical-align: middle" src="../../assets/images/aap-logo.png" width="100" alt="AAP Logo"></a>
     <a target="_blank" href="https://docs.redhat.com/en/documentation/openshift_container_platform/4.19#Virtualization"><img style="vertical-align: middle" src="../../assets/images/openshift-logo.png" width="100" alt="OpenShift Logo"></a>
-    <a target="_blank" href="https://github.com/TimGrt/Ansible-Hackathon"><img style="vertical-align: middle" src="../../assets/images/git-logo.png" width="100" alt="Git Logo"></a>
+    <a target="_blank" href="https://github.com/computacenter-com/ansible-hackathon"><img style="vertical-align: middle" src="../../assets/images/git-logo.png" width="100" alt="Git Logo"></a>
 </p>
 
 ## Übersicht

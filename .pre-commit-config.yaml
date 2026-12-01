@@ -15,11 +15,11 @@ repos:
       - id: requirements-txt-fixer
         name: Sort entries in requirements.txt
   - repo: https://github.com/igorshubovych/markdownlint-cli
-    rev: v0.45.0
+    rev: v0.50.1
     hooks:
       - id: markdownlint
         name: Lint Markdown files
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.33.3
+    rev: 0.40.0
     hooks:
       - id: check-github-workflows
