@@ -1,8 +1,9 @@
 # Dynatrace, AAP and EDA
 
 <p align="center">
-    <a target="_blank" href="https://www.redhat.com/en"><img style="vertical-align: middle" src="../assets/images/redhat.jpg" width="150" alt="Red Hat logo"></a>
-    <a target="_blank" href="https://www.dynatrace.com/"><img style="vertical-align: middle" src="../assets/images/dynatrace.png" width="150" alt="Dynatrace Logo"></a>
+    <a target="_blank" href="https://www.redhat.com/en"><img style="vertical-align: middle" src="../assets/images/aap-logo.png" width="100" alt="Red Hat logo"></a>
+    <a target="_blank" href="https://www.dynatrace.com/"><img style="vertical-align: middle" src="../assets/images/dynatrace-emblem.png" width="100" alt="Dynatrace Logo"></a>
+    <a target="_blank" href="https://www.gitlab.com"><img style="vertical-align: middle" src="../assets/images/git-logo.png" width="100" alt="Gitlab logo"></a>
 </p>
 
 ## Übersicht
