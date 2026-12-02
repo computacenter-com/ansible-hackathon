@@ -110,9 +110,6 @@ nav:
   - "Overview":
       - index.md
       - "Demo Umgebung": demo_environment.md
-  - "Use-Case 1":
-    - usecase_one/usecase_one_description.md
-    - "Dokumentation": usecase_one/usecase_one_documentation.md
-  - "Use-Case 2":
-    - usecase_two/usecase_two_description.md
-    - "Dokumentation": usecase_two/usecase_two_documentation.md
+  - "Usecase":
+    - usecase/usecase_description.md
+    - "Zusatzaufgabe": usecase/usecase_optional.md
