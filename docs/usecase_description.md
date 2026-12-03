@@ -24,12 +24,8 @@ Folgende Tools sollen hier bei zum Einsatz kommen:
 
 ## Vorgehen
 
-* [x] **Step 1**  
-   
-
-* [x] **Step 2**  
-   
-
+* [x] **Step 1**
+* [x] **Step 2**
 * [x] **Step 3**  
     Event-Driven Automation Rulebook erstellen und auf ein beliebiges Event hören z.B. Prozess oder Änderung des Dynatrace Events. Durch das getriggerte Event wird ein Playbook (lokal) oder ein Job/Workflow-Template in der AAP ausgeführt werden. Alles soll nach den Tests über die AAP 2.6 funktionieren.
 

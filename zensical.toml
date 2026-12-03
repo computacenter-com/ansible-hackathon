@@ -1,0 +1,190 @@
+[project]
+site_name = "Ansible Hackathon Guide"
+site_description = "Guide for Computacenter Ansible Hackathon"
+site_author = "Tim Grützmacher"
+site_url = "https://computacenter-com.github.io/ansible-hackathon/"
+copyright = "Copyright &copy; Computacenter Ansible Community 2025-2026"
+
+repo_url = "https://github.com/computacenter-com/ansible-hackathon"
+repo_name = "computacenter-com/ansible-hackathon"
+
+extra_javascript = [
+    "https://unpkg.com/tablesort@5.7.1/src/tablesort.js",
+    "assets/javascripts/extra/tablesort.js",
+    "assets/javascripts/extra/mermaid-logos.js"
+]
+
+extra_css = [
+    "assets/stylesheets/extra.css",
+    "assets/stylesheets/tables.css"
+]
+
+nav = [
+  {"Start" = "index.md"},
+  {"Zielsetzung" = "zielsetzung.md"},
+  {"Demo Umgebungen" = "demo_environment.md"},
+  {"Zusätzliche Aufgaben" = "optionale_aufgaben.md"},
+]
+
+# ----------------------------------------------------------------------------
+# Section for configuring theme options
+# ----------------------------------------------------------------------------
+[project.theme]
+variant = "modern"
+# Uncomment to display announcement banner
+custom_dir = "docs/assets/overrides"
+logo = "assets/images/ansible-logo-black.png"
+favicon = "assets/images/ansible-logo-black.png"
+language = "en"
+features = [
+    # "announce.dismiss",
+    "content.code.annotate",
+    "content.code.copy",
+    "content.footnote.tooltips",
+    "content.tooltips",
+    "navigation.footer",
+    "navigation.instant",
+    "navigation.instant.prefetch",
+    "navigation.prune",
+    "navigation.sections",
+    "navigation.tabs",
+    "navigation.top",
+    "navigation.tracking",
+    "toc.follow",
+    "toc.integrate"
+]
+
+[project.theme.icon.admonition]
+example = "lucide/search-code"
+quote = "lucide/folder-tree"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+palette.primary = "red"
+palette.accent = "blue"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+palette.primary = "blue"
+palette.accent = "red"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+# ----------------------------------------------------------------------------
+# The "extra" section contains miscellaneous settings.
+# ----------------------------------------------------------------------------
+[[project.extra.social]]
+icon = "simple/githubactions"
+link = "https://github.com/computacenter-com/ansible-hackathon/actions"
+name = "Github Actions"
+
+# ----------------------------------------------------------------------------
+# Markdown Extensions
+# ----------------------------------------------------------------------------
+[project.markdown_extensions.abbr]
+# https://zensical.org/docs/authoring/tooltips/#add-abbreviations
+
+[project.markdown_extensions.admonition]
+# https://zensical.org/docs/setup/extensions/python-markdown/#admonition
+
+[project.markdown_extensions.attr_list]
+# https://zensical.org/docs/setup/extensions/python-markdown/#attribute-lists
+
+[project.markdown_extensions.md_in_html]
+# https://zensical.org/docs/setup/extensions/python-markdown/#markdown-in-html
+
+# ----------------------------------------------------------------------------
+# Markdown Extensions PyMdownX
+# ----------------------------------------------------------------------------
+[project.markdown_extensions.pymdownx.blocks.caption]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#caption
+
+[project.markdown_extensions.pymdownx.details]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#details
+
+[project.markdown_extensions.pymdownx.emoji]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#emoji
+emoji_generator = "zensical.extensions.emoji.to_svg"
+emoji_index = "zensical.extensions.emoji.twemoji"
+
+[project.markdown_extensions.pymdownx.highlight]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#highlight
+anchor_linenums = true
+line_spans = "__span"
+linenums_style = "pymdownx-inline"
+pygments_lang_class = true
+
+[project.markdown_extensions.pymdownx.inlinehilite]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#inlinehilite
+
+[project.markdown_extensions.pymdownx.keys]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#keys
+
+[project.markdown_extensions.pymdownx.snippets]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#snippets
+auto_append = ["includes/abbreviations.md"]
+base_path = [".", "docs/ansible/snippets", "docs/automation-platform/snippets", "docs/development/snippets"]
+
+[project.markdown_extensions.pymdownx.superfences]
+# https://zensical.org/docs/setup/extensions/python-markdown-extensions/#superfences
+custom_fences = [{ name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }]
+
+[project.markdown_extensions.pymdownx.tabbed]
+# https://zensical.org/docs/authoring/content-tabs/#content-tabs
+alternate_style = true
+
+[project.markdown_extensions.pymdownx.tasklist]
+# https://zensical.org/docs/compatibility/markdown/python-markdown-extensions/#tasklist
+custom_checkbox = true
+
+# ----------------------------------------------------------------------------
+# Markdown Extensions Zensical
+# ----------------------------------------------------------------------------
+[project.markdown_extensions.zensical.extensions.macros]
+# https://zensical.org/docs/setup/extensions/macros/#macros
+render_by_default = false
+on_undefined = "strict"
+j2_block_start_string = "<%"
+j2_block_end_string = "%>"
+j2_variable_start_string = "<<"
+j2_variable_end_string = ">>"
+j2_comment_start_string = "<#"
+j2_comment_end_string = "#>"
+
+[project.markdown_extensions.zensical.extensions.preview]
+# https://zensical.org/docs/setup/navigation/#instant-previews
+configurations = [
+  { sources.include = [
+    "index.md",
+    "get-started/index.md",
+    "ansible/index.md",
+    "automation-platform/index.md",
+    "development/index.md"
+    ]},
+]
+
+# ----------------------------------------------------------------------------
+# Plugins
+# ----------------------------------------------------------------------------
+[project.plugins.autorefs]
+
+[project.plugins.git-revision-date-localized]
+type = "custom"
+custom_format = "Last edited on %B %-d, %Y"
+timezone = "Europe/Berlin"
+exclude = [ "**index.md" ]
+
+[project.plugins.minify]
+minify_html = true
+minify_js = true
+
+[project.plugins.meta]

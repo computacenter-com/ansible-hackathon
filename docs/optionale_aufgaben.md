@@ -2,21 +2,17 @@
 
 ## Übersicht
 
-
 ## Vorgehen
 
 * [x] **Step 1**  
-   
 
 * [x] **Step 2**  
-   
 
 * [x] **Step 3**  
 
-
-## Links
+## Hilfreiche Links
 
 Einige hilfreiche Tipps findet ihr hier:
 
-* Link1
+* [Ansible-Sign Dokumentation](https://docs.ansible.com/projects/sign/en/latest/){ target="_blank" }
 * Link2
