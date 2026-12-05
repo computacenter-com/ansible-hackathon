@@ -42,10 +42,11 @@ Wir arbeiten alle auf ein **gemeinsames Ziel** hin, jede Gruppe teilt sich eine 
 
 <div class="grid cards" markdown>
 <!-- markdownlint-disable MD007 -->
+
 * :lucide-user-group:{ .group1-icon } &nbsp; **Gruppe 1**
 
     ---
-    * Marcus Krause
+    * Marcus
     * Gruppenmitglied 2
     * Gruppenmitglied 3
     * Gruppenmitglied 4
@@ -53,7 +54,7 @@ Wir arbeiten alle auf ein **gemeinsames Ziel** hin, jede Gruppe teilt sich eine 
 * :lucide-user-group:{ .group2-icon } &nbsp; **Gruppe 2**
 
     ---
-    * Tim Grützmacher
+    * Tim
     * Gruppenmitglied 2
     * Gruppenmitglied 3
     * Gruppenmitglied 4
@@ -61,7 +62,7 @@ Wir arbeiten alle auf ein **gemeinsames Ziel** hin, jede Gruppe teilt sich eine 
 * :lucide-user-group:{ .group3-icon } &nbsp; **Gruppe 3**
 
     ---
-    * Jonathan Schmidt
+    * Jonathan
     * Gruppenmitglied 2
     * Gruppenmitglied 3
     * Gruppenmitglied 4
@@ -69,7 +70,7 @@ Wir arbeiten alle auf ein **gemeinsames Ziel** hin, jede Gruppe teilt sich eine 
 * :lucide-user-group:{ .group4-icon } &nbsp; **Gruppe 4**
 
     ---
-    * Eslem Bayraktar
+    * Eslem
     * Gruppenmitglied 2
     * Gruppenmitglied 3
     * Gruppenmitglied 4

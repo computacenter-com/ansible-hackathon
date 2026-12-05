@@ -1,9 +1,11 @@
 # Dynatrace, AAP and EDA
 
 <p align="center">
-    <a target="_blank" href="https://www.redhat.com/en"><img style="vertical-align: middle" src="../assets/images/aap-logo.png" width="100" alt="Red Hat logo"></a>
-    <a target="_blank" href="https://www.dynatrace.com/"><img style="vertical-align: middle" src="../assets/images/dynatrace-emblem.png" width="200" alt="Dynatrace Logo"></a>
-    <a target="_blank" href="https://www.gitlab.com"><img style="vertical-align: middle" src="../assets/images/ansible-eda-logo.png" width="100" alt="Gitlab logo"></a>
+
+    <a target="_blank" href="https://www.dynatrace.com/"><img style="vertical-align: middle" src="../assets/images/dynatrace-logo-simple.png" width="90" alt="Dynatrace Logo"></a>
+    <a target="_blank" href="https://www.redhat.com/en/technologies/management/ansible/event-driven-ansible"><img style="vertical-align: middle" src="../assets/images/ansible-eda-logo.png" width="100" alt="Gitlab logo"></a>
+    <a target="_blank" href="https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/latest"><img style="vertical-align: middle" src="../assets/images/aap-logo.png" width="100" alt="Red Hat logo"></a>
+
 </p>
 
 ## Übersicht
@@ -28,11 +30,14 @@ Folgende Tools sollen hier bei zum Einsatz kommen:
 * [x] **Step 2**
 * [x] **Step 3**
 
-Event-Driven Automation Rulebook erstellen und auf ein beliebiges Event hören z.B. Prozess oder Änderung des Dynatrace Events. Durch das getriggerte Event wird ein Playbook (lokal) oder ein Job/Workflow-Template in der AAP ausgeführt werden. Alles soll nach den Tests über die AAP 2.6 funktionieren.
+Event-Driven Automation Rulebook erstellen und auf ein beliebiges Event hören z.B. Prozess oder Änderung des Dynatrace Events. Durch das getriggerte Event wird ein Playbook (lokal, während der Entwicklung) oder ein Job/Workflow-Template in der AAP ausgeführt werden. Alles soll nach den Tests über die AAP funktionieren.
 
 ## Hilfreiche Links
 
-Einige hilfreiche Tipps findet ihr hier:
+Einige hilfreiche Tipps zur Umsetzung des Use-Cases gibt es hier.
+
+### Event-Driven Ansible
 
 * [Ansible-Rulebook Dokumentation](https://docs.ansible.com/projects/rulebook/en/latest/){ target="_blank" }
-* Link2
+* [Decision Environemts (Red Hat Dokumentation)](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/2.7/get_started-con_gs_execution_env){ target="_blank" }
+* [EDA in Dynatrace Dokumentation](https://docs.dynatrace.com/docs/analyze-explore-automate/workflows/default-workflow-actions/actions/red-hat/redhat-even-driven-ansible){ target="_blank" }
