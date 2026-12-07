@@ -183,6 +183,8 @@ custom_format = "Last edited on %B %-d, %Y"
 timezone = "Europe/Berlin"
 exclude = [ "**index.md" ]
 
+[project.plugins.glightbox]
+
 [project.plugins.minify]
 minify_html = true
 minify_js = true

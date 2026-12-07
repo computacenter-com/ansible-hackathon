@@ -59,3 +59,12 @@ Hier findet ihr die Links zu den Demo-Umgebungen, jede Gruppe hat eine eigene AA
     </figure>
 <!-- markdownlint-enable MD007 -->
 </div>
+
+## Easytrade UI öffnen
+
+Der Link zu der Easytrade UI ist in der Dynatrace VScode Instanz hinterlegt, öffnet ein Terminal, dort sind die Links verfügbar.
+
+<figure markdown="span">
+![Dynatrace VSCode App Links](assets/images/dynatrace-vscode-app-links.png){ width="600" }
+<figcaption></figcaption>
+</figure>

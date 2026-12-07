@@ -47,32 +47,32 @@ Wir arbeiten alle auf ein **gemeinsames Ziel** hin, jede Gruppe teilt sich eine 
 
     ---
     * Marcus
-    * Gruppenmitglied 2
-    * Gruppenmitglied 3
-    * Gruppenmitglied 4
+    * Tim F.
+    * Carsten
+    * Kevin
 
 * :lucide-user-group:{ .group2-icon } &nbsp; **Gruppe 2**
 
     ---
-    * Tim
-    * Gruppenmitglied 2
-    * Gruppenmitglied 3
-    * Gruppenmitglied 4
+    * Jonathan
+    * Merlin
+    * Mario
+    * Thorsten
 
 * :lucide-user-group:{ .group3-icon } &nbsp; **Gruppe 3**
 
     ---
-    * Jonathan
-    * Gruppenmitglied 2
-    * Gruppenmitglied 3
-    * Gruppenmitglied 4
+    * Tobias
+    * Eslem
+    * Kotse
+    * Til
 
 * :lucide-user-group:{ .group4-icon } &nbsp; **Gruppe 4**
 
     ---
-    * Eslem
-    * Gruppenmitglied 2
-    * Gruppenmitglied 3
-    * Gruppenmitglied 4
+    * Tim G.
+    * Josef
+    * Arthur
+    * Yannick
 <!-- markdownlint-enable MD007 -->
 </div>
