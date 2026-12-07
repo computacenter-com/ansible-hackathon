@@ -31,3 +31,53 @@ Zur Automatisierung der Ansible Automation Platform (Controller, EDA, Automation
 
 * [Ansible-Sign Dokumentation](https://docs.ansible.com/projects/sign/en/latest/){ target="_blank" }
 * [Project Signing und Verifikation in der AAP](https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/latest/develop-assembly_controller_project_signing){ target="_blank" }
+
+### Dynatrace Fehler ermitteln und Ansible ausführen
+Schwierigkeitsgrad: Herausfordernd | Zeit: 45–60 Minuten
+
+Astroshop's recommendation service läuft instabil, was zu zeitweiligen Ausfällen führt.
+
+Aufgabe: 
+
+Teil A: Dynatrace
+
+* Den fehlerhaften Dienst identifizieren.
+* Die Fehlerquote und die betroffenen Anfragen untersuchen.
+* Eine Dynatrace-Warnmeldung für den Dienst erstellen.
+* Einen Dynatrace-Workflow konfigurieren, der die Fehlerbehebung auslöst.
+
+Teil B: Ansible
+
+* Erstellen Sie ein Ansible-Playbook, das:
+    * den betroffenen Dienst oder die betroffene Bereitstellung neu startet.
+    * überprüft, ob der Dienst wieder einwandfrei funktioniert.
+    * den Dynatrace-Workflow mit einer Jobvorlage der Ansible Automation Platform verknüpft.
+
+**Gewünschtes Resultat**
+Ein funktionierender automatisierter Behebungsprozess.
+
+Prozesskette:
+
+```
+Astroshop
+   |
+   v
+Service Failure
+   |
+   v
+Dynatrace Detects Problem
+   |
+   v
+Dynatrace Workflow
+   |
+   v
+Ansible Automation Platform
+   |
+   v
+Restart / Recovery
+   |
+   v
+Dynatrace Validates Recovery
+```
+
+**Bonus**: Fügen Sie einen Überprüfungsschritt hinzu, der prüft, ob die Fehlerquote unter den festgelegten Schwellenwert fällt.
