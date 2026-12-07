@@ -2,9 +2,9 @@
 
 <p align="center">
 
-    <a target="_blank" href="https://www.dynatrace.com/"><img style="vertical-align: middle" src="../assets/images/dynatrace-logo-simple.png" width="90" alt="Dynatrace Logo"></a>
-    <a target="_blank" href="https://www.redhat.com/en/technologies/management/ansible/event-driven-ansible"><img style="vertical-align: middle" src="../assets/images/ansible-eda-logo.png" width="100" alt="Gitlab logo"></a>
-    <a target="_blank" href="https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/latest"><img style="vertical-align: middle" src="../assets/images/aap-logo.png" width="100" alt="Red Hat logo"></a>
+    <a target="_blank" href="https://www.dynatrace.com/"><img style="vertical-align: middle" src="assets/images/dynatrace-logo-simple.png" width="90" alt="Dynatrace Logo"></a>
+    <a target="_blank" href="https://www.redhat.com/en/technologies/management/ansible/event-driven-ansible"><img style="vertical-align: middle" src="assets/images/ansible-eda-logo.png" width="100" alt="EDA logo"></a>
+    <a target="_blank" href="https://docs.redhat.com/en/documentation/red_hat_ansible_automation_platform/latest"><img style="vertical-align: middle" src="assets/images/aap-logo.png" width="100" alt="Red Hat logo"></a>
 
 </p>
 
