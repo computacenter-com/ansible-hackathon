@@ -1,17 +1,70 @@
+---
+hide:
+    - navigation
+    - toc
+---
 # Demo Umgebung
 
-Hier findet ihr die Links zur Demo-Umgebung:
+Hier findet ihr die Links zu den Demo-Umgebungen, jede Gruppe hat eine eigene AAP- und Dynatrace-Instanz.
 
-!!! warning
-    ADD LINKS HERE AFTER DEPLOYMENT!
+<div class="grid cards" markdown>
+<!-- markdownlint-disable MD007 -->
 
-## AAP Automatisierung
+* :lucide-user-group:{ .group1-icon } &nbsp; **Gruppe 1**
 
-Zur Automatisierung der Ansible Automation Platform (Controller, EDA, Automation Hub) sind die folgenden Links hilfreich:
+    ---
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/aap-logo.png){ width="80" }](https://www.redhat.com/en){ target=_blank }
+    <figcaption>[AAP Demo-Umgebung](https://www.redhat.com/en){ target=_blank }</figcaption>
+    </figure>
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/dynatrace-logo-simple.png){ width="80" }](https://www.dynatrace.com/de/){ target=_blank }
+    <figcaption>[Dynatrace Demo-Umgebung](https://www.dynatrace.com/de/){ target=_blank }</figcaption>
+    </figure>
 
-* [infra.aap_configuration auf Galaxy](https://galaxy.ansible.com/ui/repo/published/infra/aap_configuration/){ target=_blank }
-* [Github Repository für infra.aap_configuration Collection](https://github.com/redhat-cop/infra.aap_configuration){ target=_blank }
-* [Beispiel Template für AAP Configuration as Code](https://github.com/redhat-cop/aap_configuration_template){ target=_blank }
+* :lucide-user-group:{ .group2-icon } &nbsp; **Gruppe 2**
 
-!!! tip
-    Verwendet die *Certified Collection* aus dem Red Hat Automation Hub!
+    ---
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/aap-logo.png){ width="80" }](https://www.redhat.com/en){ target=_blank }
+    <figcaption>[AAP Demo-Umgebung](https://www.redhat.com/en){ target=_blank }</figcaption>
+    </figure>
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/dynatrace-logo-simple.png){ width="80" }](https://www.dynatrace.com/de/){ target=_blank }
+    <figcaption>[Dynatrace Demo-Umgebung](https://www.dynatrace.com/de/){ target=_blank }</figcaption>
+    </figure>
+
+* :lucide-user-group:{ .group3-icon } &nbsp; **Gruppe 3**
+
+    ---
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/aap-logo.png){ width="80" }](https://www.redhat.com/en){ target=_blank }
+    <figcaption>[AAP Demo-Umgebung](https://www.redhat.com/en){ target=_blank }</figcaption>
+    </figure>
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/dynatrace-logo-simple.png){ width="80" }](https://www.dynatrace.com/de/){ target=_blank }
+    <figcaption>[Dynatrace Demo-Umgebung](https://www.dynatrace.com/de/){ target=_blank }</figcaption>
+    </figure>
+
+* :lucide-user-group:{ .group4-icon } &nbsp; **Gruppe 4**
+
+    ---
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/aap-logo.png){ width="80" }](https://www.redhat.com/en){ target=_blank }
+    <figcaption>[AAP Demo-Umgebung](https://www.redhat.com/en){ target=_blank }</figcaption>
+    </figure>
+    <figure markdown="span">
+    [![Red Hat Logo](assets/images/dynatrace-logo-simple.png){ width="80" }](https://www.dynatrace.com/de/){ target=_blank }
+    <figcaption>[Dynatrace Demo-Umgebung](https://www.dynatrace.com/de/){ target=_blank }</figcaption>
+    </figure>
+<!-- markdownlint-enable MD007 -->
+</div>
+
+## Easytrade UI öffnen
+
+Der Link zu der Easytrade UI ist in der Dynatrace VScode Instanz hinterlegt, öffnet ein Terminal, dort sind die Links verfügbar.
+
+<figure markdown="span">
+![Dynatrace VSCode App Links](assets/images/dynatrace-vscode-app-links.png){ width="600" }
+<figcaption></figcaption>
+</figure>

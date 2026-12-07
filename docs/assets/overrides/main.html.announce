@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 
+<!--- To enable the announcement banner, remove the .announce extension from the file -->
 {% block announce %}
   <!-- Add announcement here, including arbitrary HTML -->
   <span class="twemoji">{% include ".icons/octicons/heart-24.svg" %}</span> &nbsp; <b>Welcome to the first CC Ansible Hackathon!</a></b>
