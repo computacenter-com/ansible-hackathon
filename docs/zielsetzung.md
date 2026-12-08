@@ -31,7 +31,7 @@ Event-Driven Automation Rulebook erstellen und auf ein beliebiges Event hören z
 * [x] **Decision Environment erstellen welches das Dynatrace EDA-Plugin enthält**
 * [x] **Playbook(s) erstellen, welches den Fehler behebt (Zurücksetzen des Problem-Triggers per API Call)**
 * [x] **Job/Workflow-Template in der AAP erstellen, welches zuvor erstelltes Playbook ausführt**
-* [X] ***Problem* generieren (z.B. hohe CPU-Last), im Easytrade UI über :material-wrench-outline:**
+* [X] ***Problem* generieren (z.B. hohe CPU-Last), im Easytrade UI über :material-flag-variant:**
 ![Dynatrace Problems](assets/images/dynatrace-easytrade-problems-feature.png){ width="400", loading=lazy }
 ![Dynatrace Problems](assets/images/dynatrace-problems.png){ width="600", loading=lazy }
 
